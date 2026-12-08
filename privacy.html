@@ -10,39 +10,66 @@
 <main>
 <nav><a href="index.html">Iris Insights</a> · <a href="privacy.vi.html">Tiếng Việt</a></nav>
 <h1>Privacy Policy</h1>
-<p>Effective: 08/12/2026. Iris Insights, a research and analytics app for YouTube creators, is a Windows desktop application published by Phạm Tuấn Anh ("we").</p>
+<p>Version 2026-12-08.3, effective 8 December 2026. Iris Insights, a research and analytics app for YouTube creators, is a Windows desktop application published by Phạm Tuấn Anh ("we"). The app asks you to agree to this policy before it can be used, and asks again when the version changes.</p>
+
 <h2>Summary</h2>
-<p>The app runs on your computer. We operate no server for it, and it contains no telemetry, advertising, tracking or cookies of ours. We do not receive your data.</p>
+<p>The app runs on your computer. We operate no server for it and do not receive your data. It contains no telemetry or advertising and places no cookies or similar tracking technology of ours. When you sign in, Google's pages open in your own browser and Google applies its own cookies there.</p>
+
 <h2>YouTube API Services</h2>
-<p>The app uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="http://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<h2>Data the app accesses</h2>
+<p>The app uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>YouTube API Data</h2>
 <ul>
-<li><b>Public YouTube data</b> with your own API key: channel and video details, statistics and comments.</li>
-<li><b>Authorized data</b>, only for channels you connect with Google sign-in, with read-only permissions: channel identity, YouTube Analytics reports, reach reports (impressions, click-through rate) and, only if you ask for it, estimated revenue. The app cannot change anything on your channel.</li>
-<li><b>Your content</b>: workspaces, notes, conversations, attached files and YouTube Studio CSV files you import.</li>
+<li><b>Public YouTube data</b>, read with your own API key: channel and video details, statistics and comments.</li>
+<li><b>Authorized data</b>, only for channels you connect with Google sign-in, with read-only permissions: channel identity (ID, name, picture), YouTube Analytics reports, reach reports (impressions, click-through rate) and, only if you turn it on, estimated revenue. The app cannot change anything on your channel.</li>
 </ul>
+
+<h2>Your own content</h2>
+<p>This is not YouTube API Data: workspaces and their profiles, notes, collections you organise, messages you type, files you attach, and YouTube Studio CSV files you import yourself. A saved item or an AI answer can contain YouTube API Data; that part follows the rules for YouTube API Data below.</p>
+
 <h2>Storage and security</h2>
 <p>Data is stored in a database in a folder on your computer. API keys and sign-in tokens are encrypted with Windows credential protection and are not part of the database or its backups. Anyone who can use your Windows account may be able to read the local data.</p>
+
 <h2>Who receives data</h2>
 <ul>
-<li><b>Google</b>: requests to the YouTube APIs and sign-in service. Thumbnails are loaded from Google image servers.</li>
-<li><b>OpenRouter and the model provider it routes to</b>, only when you use the AI Coach and after you accept the in-app disclosure: your messages and attachments, your workspace profile, and the public YouTube data needed to answer. Their handling of this data is governed by their terms; see the <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a>.</li>
-<li><b>Authorized data is not sent to any AI provider in the current version.</b> Anything you type, paste or attach yourself is sent as your message. If a later version offers AI analysis of authorized data, it will be off by default, need your consent per channel and data category, use only listed providers with zero data retention, and this policy will be updated first.</li>
+<li><b>Google</b>: requests to the YouTube APIs and the sign-in service. Thumbnails are loaded from Google image servers.</li>
+<li><b>OpenRouter and the model provider it routes to</b>, only when you use the AI Coach and after you accept the in-app AI disclosure: your messages and attachments, your workspace profile, and the public YouTube data needed to answer. Their handling of this data is governed by their terms; see the <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a>.</li>
 </ul>
+<p>Authorized data is not sent to any AI provider in the current version. The app refuses attachments that look like analytics export files. It cannot recognise numbers you type or paste, or screenshots: those are sent as your message, so do not include private analytics that you do not want to share.</p>
 <p>We do not sell data or use it for advertising. We do not use Google user data to develop, improve or train AI or machine-learning models. The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
-<h2>Retention</h2>
+
+<h2>AI analysis of authorized data (optional, currently switched off)</h2>
+<p>At the date of this version the feature is <b>switched off</b>: no consent to it can be given and no authorized data is sent to an AI provider. It is switched on only if there is a sufficient basis under the YouTube Developer Policies and the provider requirements are verified. Your own agreement alone does not switch it on, and nothing here means that Google or YouTube has approved it. The app shows in Settings, AI Privacy whether it is on. If it is switched on, it works as follows.</p>
+<ul>
+<li><b>Consent</b>: off by default. You choose per connected channel and per data category.</li>
+<li><b>Data categories</b>: channel totals and daily values, video results, audience retention, traffic sources, reach (impressions, click-through rate), audience demographics, countries and devices. Video titles, publication dates and lengths, and the channel name and ID, go with them where needed. Only what a question needs is requested. <b>Revenue data is not included.</b></li>
+<li><b>Never sent</b>: sign-in tokens, Google account credentials, API keys, your email address.</li>
+<li><b>Purpose</b>: only to answer your question in the AI Coach: to show figures as YouTube reports them, to give qualitative observations and to suggest improvements to your content.</li>
+<li><b>No derived metrics</b>: the AI is not to create scores, ratios, forecasts or other new metrics. The app also checks each answer and removes sentences with figures that are not in the data. This automatic check cannot catch everything.</li>
+<li><b>Recipients</b>: OpenRouter and the model providers named here. The first and only one under evaluation is <b>Amazon Bedrock</b> (<code>amazon-bedrock</code>) with the model <code>anthropic/claude-sonnet-5.5</code>. Another provider or model is added to this page before it is used.</li>
+<li><b>Provider retention</b>: requests are limited to an endpoint that OpenRouter lists as zero data retention, with data collection denied and no fallback to other providers. This rests on OpenRouter's and the provider's own statements, which we cannot audit. It does not rule out short-lived caching in memory, safety screening (including for child sexual abuse material) that can keep flagged content, or retention required by law. OpenRouter keeps request metadata such as token counts. See the <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a> and <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html">Amazon Bedrock data protection</a>.</li>
+<li><b>Revocation</b>: you can withdraw consent at any time in Settings, AI Privacy. No further request then includes that data, including earlier answers written from it. Data already sent cannot be recalled.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
 <ul>
 <li>Public YouTube API data, and AI answers that contain API data: removed within 30 days.</li>
-<li>Cached analytics: at most 30 days. Disconnecting a channel deletes its stored authorized data at once. If authorization is lost, it is deleted after 7 days; if it cannot be verified for 30 days, it is deleted.</li>
-<li>Backups contain no analytics or reach data. For up to 30 days they can still contain a connected channel's ID, name and picture address.</li>
-<li>Your own content stays until you delete it.</li>
+<li>Cached analytics: at most 30 days.</li>
+<li><b>Disconnecting a channel</b> in the app revokes access and deletes at once its stored authorization, analytics, reach data, AI consent and the text of AI answers written from its analytics, including in the conversation history.</li>
+<li><b>Removing access at Google</b>: the app finds out when it next checks the authorization and deletes the data within 7 days. If the authorization cannot be verified for 30 days, the stored data is deleted. These steps run when the app is running.</li>
+<li><b>Backups</b> contain no connected-channel identity, analytics, reach data, AI consent or AI answers written from analytics. Backups made by earlier versions of the app can still contain a connected channel's ID, name and picture address; they are removed within 30 days, or you can delete them yourself.</li>
+<li>Your own content, including imported Studio CSV files and backups of it, stays until you delete it; backups are removed within 30 days.</li>
 </ul>
+<p><b>Deleting data in this app does not delete anything stored by YouTube or Google.</b> Your videos, channel and analytics there are not affected.</p>
+
 <h2>Your choices</h2>
-<p>You can disconnect a channel on the My Channels page, delete conversations, collections and imported files, and revoke the app's access in <a href="https://security.google.com/settings/security/permissions">Google security settings</a>. To remove everything, uninstall the app and delete its data and backup folders. Files you exported stay where you saved them.</p>
+<p>You can disconnect a channel on the My Channels page, delete conversations, collections and imported files, and remove the app's access in your <a href="https://security.google.com/settings/security/permissions">Google security settings</a>. To remove everything, uninstall the app and delete its data and backup folders. Files you exported stay where you saved them. If you do not agree to this policy, do not use the app.</p>
+
 <h2>Children</h2>
 <p>The app is not directed at children.</p>
+
 <h2>Changes and contact</h2>
-<p>Changes are published on this page with a new date; a new kind of data processing asks for consent again. Contact: tnanhpt@gmail.com.</p>
+<p>Changes are published on this page with a new version and date. Questions, requests and complaints about privacy: <a href="mailto:tnanhpt@gmail.com">tnanhpt@gmail.com</a>.</p>
 </main>
 </body>
 </html>
