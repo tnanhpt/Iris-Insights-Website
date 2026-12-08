@@ -4,18 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Iris Insights</title>
+<meta name="description" content="Iris Insights, a Windows desktop app for YouTube research and analytics of your own channels.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<nav><a href="index.html">Iris Insights</a> · <a href="privacy.html">Privacy Policy</a></nav>
+<nav><a href="index.html">Iris Insights</a> · <a href="privacy.html">Privacy Policy</a> · <a href="index.vi.html">Tiếng Việt</a></nav>
 <h1>Iris Insights</h1>
-<p>A Windows desktop app for YouTube research, with analytics of your own channels and an AI Coach that works with real YouTube data. Not affiliated with YouTube or Google.</p>
+<p>Iris Insights is a Windows desktop app for YouTube creators. It helps you research videos and channels, read the analytics of your own channels, and ask an AI Coach questions that it answers from real YouTube data. It is not affiliated with YouTube or Google.</p>
+
+<h2>What the app does</h2>
+<ul>
+<li><b>Video discovery and analysis</b>: search YouTube and look at a video's details, statistics and comments.</li>
+<li><b>Channel analysis and competitors</b>: look at public channels and their recent uploads, and compare channels you follow.</li>
+<li><b>My Channels</b>: connect your own channel to see its YouTube Analytics reports, reach (impressions and click-through rate) and, if you choose, estimated revenue. You can also import CSV files from YouTube Studio.</li>
+<li><b>AI Coach</b>: chat about your research. It uses read-only YouTube tools and shows its sources.</li>
+<li><b>Research library</b>: save findings into collections with your notes.</li>
+</ul>
+<p>The interface is available in Vietnamese, English and Japanese.</p>
+
+<h2>Why the app asks for access to your Google account</h2>
+<p>Signing in with Google is optional. It is needed only for My Channels. Public research works without it, using your own API key. All permissions are read-only: the app cannot upload, edit or delete anything on your channel.</p>
+<table>
+<tr><th>Permission</th><th>What it is used for</th></tr>
+<tr><td><code>youtube.readonly</code></td><td>To identify the channel you connect (ID, name, picture) and show it in My Channels.</td></tr>
+<tr><td><code>yt-analytics.readonly</code></td><td>To show that channel's analytics and reach reports to you.</td></tr>
+<tr><td><code>yt-analytics-monetary.readonly</code></td><td>To show estimated revenue. Requested only if you turn revenue on.</td></tr>
+</table>
+
+<h2>Where your data goes</h2>
+<ul>
+<li>The app runs on your computer. We operate no server for it and do not receive your data.</li>
+<li>Data is stored on your computer. Sign-in tokens and API keys are encrypted with Windows credential protection.</li>
+<li>Analytics from your connected channels is not sent to any AI provider in the current version.</li>
+<li>The AI Coach sends your messages, attachments, workspace profile and public YouTube data to OpenRouter and the model provider it routes to, only after you accept the in-app disclosure.</li>
+</ul>
+<p>To stop access, disconnect the channel in My Channels or remove the app in your <a href="https://security.google.com/settings/security/permissions">Google security settings</a>. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2>Documents and contact</h2>
 <ul>
 <li><a href="privacy.html">Privacy Policy</a> · <a href="privacy.vi.html">Chính sách quyền riêng tư</a></li>
 <li><a href="terms.html">Terms of Service</a> · <a href="terms.vi.html">Điều khoản dịch vụ</a></li>
 </ul>
-<p>Contact: tnanhpt@gmail.com</p>
+<p>Developer: Phạm Tuấn Anh · Contact: tnanhpt@gmail.com</p>
 </main>
 </body>
 </html>
